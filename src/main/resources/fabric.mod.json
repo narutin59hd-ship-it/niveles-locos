@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "nivelesmod",
+  "version": "${version}",
+  "name": "Niveles Locos",
+  "description": "Arbol de habilidades por herramienta y armadura. Pulsa B para abrirlo.",
+  "authors": ["Tu"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.niveleslocos.NivelesMod"],
+    "client": ["com.niveleslocos.client.NivelesClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
